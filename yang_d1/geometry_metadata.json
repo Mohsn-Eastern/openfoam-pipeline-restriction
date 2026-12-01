@@ -1,0 +1,27 @@
+{
+  "source": "Yang et al. 2019 Table 4 (experimental, not numerical geometry)",
+  "case_id": "D1",
+  "D_m": 0.019049999999999997,
+  "d_m": 0.0127,
+  "L_m": 2.032,
+  "restriction_start_m": 0.381,
+  "restriction_end_m": 0.5842,
+  "flow_gpm_us": 2.7,
+  "measured_dp_Pa": 5340.0,
+  "unverified": [
+    "pressure-tap positions",
+    "applicable measured delta-p surfaces",
+    "actual pipe fittings",
+    "fluid temperature and roughness"
+  ],
+  "mesh": {
+    "resolution": "coarse",
+    "n_vertices": 48,
+    "n_blocks": 23,
+    "n_cells_nominal": 172480,
+    "n_boundary_faces_block_level": 38,
+    "n_inlet_faces_block_level": 9,
+    "n_outlet_faces_block_level": 9,
+    "n_internal_faces_block_level": 50
+  }
+}

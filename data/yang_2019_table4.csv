@@ -1,0 +1,17 @@
+case_id,study_group,pipe_diameter_in,pipe_length_in,restriction_diameter_in,restriction_length_in,restriction_start_in,flow_gpm_us,measured_dp_pa,source
+D1,diameter,0.75,80,0.5,8,15,2.7,5340,Yang2019_Table4_p9
+D2,diameter,0.75,80,0.34,8,15,2.7,17490,Yang2019_Table4_p9
+D3,diameter,0.75,80,0.24,8,15,2.7,51200,Yang2019_Table4_p9
+D4,diameter,0.75,80,0.5,8,50,2.7,4890,Yang2019_Table4_p9
+D5,diameter,0.75,80,0.34,8,50,2.7,19340,Yang2019_Table4_p9
+D6,diameter,0.75,80,0.24,8,50,2.7,57600,Yang2019_Table4_p9
+P1,location,0.75,80,0.5,8,15,2.7,5300,Yang2019_Table4_p9
+P2,location,0.75,80,0.5,8,22,2.7,5240,Yang2019_Table4_p9
+P3,location,0.75,80,0.5,8,35,2.7,4970,Yang2019_Table4_p9
+P4,location,0.75,80,0.5,8,37,2.7,4720,Yang2019_Table4_p9
+P5,location,0.75,80,0.5,8,50,2.7,5710,Yang2019_Table4_p9
+P6,location,0.75,80,0.5,8,58,2.7,4860,Yang2019_Table4_p9
+L1,length,0.75,80,0.5,4,23,2.7,4910,Yang2019_Table4_p9
+L2,length,0.75,80,0.5,8,23,2.7,6240,Yang2019_Table4_p9
+L3,length,0.75,80,0.5,40,20,2.7,7910,Yang2019_Table4_p9
+L4,length,0.75,80,0.5,72,4,2.7,8450,Yang2019_Table4_p9
