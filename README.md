@@ -60,12 +60,6 @@ yang_d1/geometry_metadata.json Generated case metadata
 docs/                           Methodology, provenance and figure
 ```
 
-## Verification boundaries and outstanding work
-
-- No flow solver, boundary-condition setup for a solved flow field, turbulence analysis, or pressure-drop result has been verified.
-- No mesh independence or discretization-error estimation has been performed.
-- Pressure-tap positions, actual fittings, fluid properties and pipe roughness have not been reconstructed sufficiently for experimental pressure-drop validation.
-- This repository is **independent of any OpenModelica/CODESYS/PLC project** and makes no claim of CFD-informed control design.
 
 ## Reference
 
