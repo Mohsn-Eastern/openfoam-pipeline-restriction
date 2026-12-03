@@ -483,4 +483,4 @@ This repository demonstrates a reproducible OpenFOAM geometry and meshing workfl
 
 **It is not presented as an experimentally validated CFD model or a completed industrial pipeline-design assessment.**
 
-No software license has been selected. Redistribution and reuse permissions should be reviewed before adding a license.
+
