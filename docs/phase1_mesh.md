@@ -21,11 +21,6 @@ The model is an **idealized straight circular water pipe with an abrupt concentr
 
 The restriction starts at `z=0.3810 m` and ends at `z=0.5842 m`. The domain ends at `z=2.032 m`.
 
-## Generated mesh structure
-
-The mesh is a full 3D conformal all-hex O-grid with 23 blocks: 9 upstream, 5 in the throat, and 9 downstream. The outer annular blocks stop/start at the abrupt contraction/expansion, creating flat step faces. Four quarter-circle edges per radius per axial station are modeled with `arc` edges; block interfaces are conformal.
-
-Patches: `inlet`, `outlet` and `walls` (the latter assigned by `defaultPatch`). Wall includes the pipe wall, the throat wall, and abrupt shoulder faces. **No symmetry or axisymmetric wedge approximation.**
 
 
 ## Original equipment versus our model
