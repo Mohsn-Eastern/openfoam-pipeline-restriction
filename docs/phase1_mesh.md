@@ -27,35 +27,6 @@ The mesh is a full 3D conformal all-hex O-grid with 23 blocks: 9 upstream, 5 in 
 
 Patches: `inlet`, `outlet` and `walls` (the latter assigned by `defaultPatch`). Wall includes the pipe wall, the throat wall, and abrupt shoulder faces. **No symmetry or axisymmetric wedge approximation.**
 
-## How to run
-
-**Generate in Windows PowerShell (no OpenFOAM required):**
-
-```powershell
-python src/generate_yang_mesh.py --case D1 --resolution coarse
-python -m unittest discover -s tests -v
-```
-
-**Then from Ubuntu / WSL**, open the project directory in its Linux mount (e.g. `cd /path/to/repo/cfd/yang_d1`), load OpenFOAM v13 if needed, and run:
-
-```bash
-source /opt/openfoam13/etc/bashrc  # if not already loaded and if installed here
-./run_mesh.sh
-```
-
-`run_mesh.sh` runs `blockMesh` and `checkMesh -allTopology -allGeometry`, producing local `log.blockMesh` and `log.checkMesh`. The archived evidence logs are preserved separately in `yang_d1/evidence/`. Do **not** start a flow solver unless `checkMesh` reports a valid mesh.
-
-Open in ParaView (if installed): `paraFoam` or `touch yang_d1.foam && paraview yang_d1.foam`, then show `Surface With Edges` and use a `Slice` filter.
-
-**Resolution:** `coarse` is a smoke-test mesh (172,480 nominal cells); `medium` increases cell count for a subsequent spatial-resolution check. These two meshes alone are not a complete grid-convergence study. Their exact adequacy must be assessed using `checkMesh`, wall treatment, pressure loss, and further grid levels if necessary.
-
-## Checks included and checks still required
-
-**Automated (Python):** source dimensions, case parameterization, positive block orientation, internal-face pairing, external patch membership, positive dimensions, nominal cell counts.
-
-**Executed in the supplied evidence:** OpenFOAM v13 `blockMesh` and `checkMesh -allTopology -allGeometry` generated and checked the coarse 172,480-cell case on 2026-11-24. The committed `yang_d1/evidence/log.checkMesh` reports `Mesh OK`. Reproduction on a separate environment remains to be independently verified.
-
-**Later:** solver case setup, turbulence and wall treatment, boundary-condition/pressure reference definition, mesh convergence, comparison against experimental measurement, sensitivity to unknown pressure-tap positions.
 
 ## Original equipment versus our model
 
